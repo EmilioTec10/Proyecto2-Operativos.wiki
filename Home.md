@@ -1,1 +1,1 @@
-Welcome to the Proyecto2-Operativos wiki!
+Bienvedido a la wiki del Proyecto2-Operativos!
