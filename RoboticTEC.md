@@ -1,0 +1,3 @@
+Este proyecto se centra en el diseño e implementación de un sistema distribuido de procesamiento de texto utilizando paralelismo real mediante la biblioteca MPI (Message Passing Interface), comunicación en red mediante sockets TCP/IP, y control de hardware físico (una mano robótica) a través de un driver de carácter desarrollado en espacio de kernel.
+
+El objetivo principal es recibir un archivo de texto cifrado desde un cliente, descifrarlo y analizarlo en paralelo para identificar la palabra más repetida. Este resultado es finalmente escrito físicamente por una mano robótica controlada por un Arduino, conectada a través del dispositivo especial /dev/robomano gestionado por un módulo del kernel Linux.
